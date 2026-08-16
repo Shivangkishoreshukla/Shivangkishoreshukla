@@ -60,7 +60,7 @@ I have hands-on experience in web development through my internship at **VEERON*
 
 **Dyal Singh College, University of Delhi**
 
-Currently in **2nd Year**
+Currently in **3rd Year**
 
 | Qualification  | Result |
 | -------------- | -----: |
