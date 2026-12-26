@@ -1,129 +1,114 @@
-# 👋 Hi, I'm Shivang Kishore
+Hi, I'm Shivang Kishore 👋
 
-### 💻 Web Developer • Full-Stack Developer • Computer Science Student
+🚀 Aspiring AI Engineer | Python Developer | LLMs | RAG | AI Agents
 
-I'm a Computer Science student at **Dyal Singh College, University of Delhi**, passionate about building modern and user-friendly web applications.
+I'm a Computer Science undergraduate at Dyal Singh College, University of Delhi, passionate about building intelligent applications by combining AI, backend engineering, and automation.
 
-I have hands-on experience in web development through my internship at **VEERON**, where I contributed to website development, frontend functionality, UI/UX improvements, and website planning.
+I enjoy developing practical solutions using Python, LLMs, APIs, and modern web technologies. My goal is to build scalable AI-powered products and explore the evolving world of Agentic AI.
 
----
-
-## 🚀 About Me
-
-* 🎓 B.Sc. (Hons) Computer Science — Dyal Singh College, University of Delhi
-* 💼 Web Developer Intern — VEERON
-* 🌐 Passionate about Web Development
-* 💡 Interested in Full-Stack Development
-* 🧩 Enjoy solving programming problems
-* 🤝 Team-oriented and adaptable
-* 📚 Always learning new technologies
+- 🔭 Working on AI-powered applications and intelligent workflows.
+- 🤖 Exploring LLMs, RAG, LangChain, LLMOps, and AI Agents.
+- 🌱 Currently learning Machine Learning, Deep Learning, Neural Networks, and PyTorch.
+- 💻 Experienced in Python, C++, JavaScript, SQL, and full-stack development.
+- ⚡ Interested in AI Engineering, Generative AI, and Automation.
+- 🎯 Always looking to learn, build, and collaborate on interesting projects.
 
 ---
 
-## 🛠️ Tech Stack
+🛠️ Tech Stack
 
-### Frontend
+Programming Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js" />
-</p>
+- Python, C++, JavaScript, SQL
 
-**HTML5 • CSS3 • JavaScript • Responsive Design • UI/UX**
+AI & Machine Learning
 
-### Development
+- Google Gemini API
+- LLM Integration
+- RAG
+- LangChain
+- Agentic AI
+- LLMOps
+- n8n
 
-* Frontend Development
-* Website Planning
-* Problem Solving
-* Debugging
-* Team Collaboration
+Currently Exploring
 
----
+- Machine Learning
+- Deep Learning
+- Neural Networks
+- PyTorch
 
-## 💼 Experience
+Web Development
 
-### Web Developer Intern — VEERON
+- React.js
+- Node.js
+- Express.js
+- HTML5, CSS3
+- Tailwind CSS
+- REST APIs
+- JWT Authentication
 
-**New Delhi | December 2025 – January 2026**
+Databases & Analytics
 
-* Developed and improved website interfaces
-* Contributed to frontend functionality
-* Assisted with UI/UX improvements
-* Participated in website planning
-* Worked on improving overall user experience
+- MySQL
+- PostgreSQL
+- MongoDB
+- SQLite
+- Power BI
 
----
+Tools
 
-## 🎓 Education
-
-### B.Sc. (Hons) Computer Science
-
-**Dyal Singh College, University of Delhi**
-
-Currently in **3rd Year**
-
-| Qualification  | Result |
-| -------------- | -----: |
-| Class 12 — PCM |    72% |
-| Class 10       |    70% |
-
----
-
-## 📂 Featured Projects
-
-### 🎓 Student Management System
-
-A web-based application for managing student and academic information.
-
-**Technologies:** JavaScript • Web Development
+- Git & GitHub
+- Vite
+- pgAdmin 4
 
 ---
 
-### 🌐 Web Development Projects
+🚀 Featured Projects
 
-Building responsive and user-friendly websites while continuously improving my frontend and software development skills.
+1. InterviewAI – AI-Powered Interview Preparation Platform
 
-🚀 More projects coming soon.
+- Full-stack AI application powered by Google Gemini API.
+- Generates personalized interview strategies using job descriptions and candidate profiles.
+- Features authentication, resume uploads, and backend APIs.
+- Tech: React.js, Node.js, Express.js, MongoDB, Gemini API.
 
----
+2. Safe-Route – Safety-Focused Navigation Platform
 
-## 🎯 Current Goals
+- Geospatial platform featuring route-safety analytics and heatmaps.
+- Location-based risk scoring and five route-comparison modes.
+- Tech: React.js, Leaflet.js, Tailwind CSS.
 
-* 🚀 Build real-world web applications
-* ⚡ Improve JavaScript and frontend development
-* 🌐 Learn modern full-stack development
-* 🧠 Strengthen problem-solving skills
-* 🔧 Learn backend technologies
-* 📂 Build a strong software portfolio
-* 🤝 Contribute to open-source projects
+3. Music Store Sales Analytics
 
----
+- Analyzed music store sales using PostgreSQL.
+- Built an interactive Power BI dashboard.
+- Analyzed revenue, customer behaviour, and genre performance.
 
-## 📊 GitHub Stats
+4. VEERON – Assistive Bio-Signal Technology
 
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Shivangkishoreshukla\&show_icons=true\&theme=tokyonight\&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Shivangkishoreshukla\&layout=compact\&theme=tokyonight\&hide_border=true)
-
-</div>
+- Core Leader in a team-based assistive technology project.
+- Worked on planning a wearable system integrating EEG, EOG, and EMG signals.
+- Explored ESP32 hardware, signal processing, and web dashboard integration.
 
 ---
 
-## 📫 Connect With Me
+🏆 Certifications & Achievements
 
-📧 **Email:** [shuklashivang419@gmail.com](mailto:shuklashivang419@gmail.com)
-
-📍 **New Delhi, India**
+- Oracle Agentic AI Certified Foundations Associate
+- AMD ROCm Certified Associate
+- Oracle AI Database Certified Foundations Associate
+- Jio Institute AI Classroom Foundation Course
+- National-Level Kabaddi Player
 
 ---
 
-<div align="center">
+🤝 Let's Connect
 
-### 💻 Learn • Build • Improve • Repeat
+- 💼 LinkedIn: "Connect with me" (YOUR_LINKEDIN_URL)
+- 📧 Email: shuklashivang419@gmail.com
+- 💻 GitHub: "Explore my repositories" (https://github.com/YOUR_GITHUB_USERNAME)
 
-⭐ Thanks for visiting my profile!
+---
 
-</div>
-
+⭐ Building, learning, and experimenting with AI — one project at a time.
